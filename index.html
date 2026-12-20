@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amma's Kitchen – fresh, comforting homemade food made with love.">
+  <title>Amma's Kitchen | Homemade with Love</title>
+  <meta name="theme-color" content="#6f3d25">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Amma's Kitchen">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Amma's Kitchen home">
+      <img src="ammas-kitchen-logo.png" alt="Amma's Kitchen – Homemade Andhra Specials">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a class="nav-active" href="#home">Home</a><a href="#menu">Products</a><a href="#story">About Us</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-tools"><a href="#menu" aria-label="Search products" class="search-icon">⌕</a><a href="#menu" aria-label="Shopping basket" class="basket-icon">🛒<span id="headerCartCount">0</span></a></div>
+    <a class="header-order" href="#contact">◉ &nbsp; Order Now</a>
+  </header>
+
+  <main>
+    <section class="hero reference-hero" id="home">
+      <div class="hero-copy">
+        <h1>Authentic<br>Homemade <span>♡</span><br>Andhra Specialities</h1>
+        <div class="hero-underline"></div>
+        <div class="hero-promises">
+          <div><span>❧</span><small>No<br>Preservatives</small></div>
+          <div><span>♙</span><small>No<br>Artificial Colours</small></div>
+          <div><span>⌂</span><small>Hygienically<br>Prepared</small></div>
+          <div><span>♡</span><small>Made<br>with Love</small></div>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Traditional Andhra homemade snacks, podis and pickles"></div>
+    </section>
+
+    <section class="home-categories" aria-labelledby="homeCategoriesTitle">
+      <h2 id="homeCategoriesTitle"><span>❧</span> Our Products <span>❧</span></h2>
+      <div class="home-category-grid">
+        <article class="home-category-card"><img src="images/snacks.png" alt="Traditional South Indian snacks"><h3>South Indian Snacks</h3><p>33 Varieties</p><a href="#menu" data-home-category="snacks">View All <b>→</b></a></article>
+        <article class="home-category-card"><img src="images/podis.png" alt="Homemade Andhra podis"><h3>Podis</h3><p>13 Varieties</p><a href="#menu" data-home-category="podis">View All <b>→</b></a></article>
+        <article class="home-category-card"><img src="images/veg-pickles.png" alt="Traditional vegetarian pickles"><h3>Veg Pickles</h3><p>15 Varieties</p><a href="#menu" data-home-category="veg-pickles">View All <b>→</b></a></article>
+        <article class="home-category-card"><img src="images/non-veg-pickles.png" alt="Traditional non-vegetarian pickles"><h3>Non-Veg Pickles</h3><p>9 Varieties</p><a href="#menu" data-home-category="non-veg-pickles">View All <b>→</b></a></article>
+      </div>
+    </section>
+
+    <section class="promise-strip">
+      <div><span>✿</span> Made fresh</div><div><span>♡</span> Homestyle flavours</div><div><span>⌂</span> From our kitchen to yours</div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">Made for your cravings</p><h2>From our kitchen<br>to your table.</h2></div>
+        <p>Discover our homemade South Indian snacks, traditional pickles and flavour-packed podis. Select your favourites and enquire about prices and availability on WhatsApp.</p>
+      </div>
+      <div class="category-filters" id="categoryFilters" aria-label="Filter menu categories">
+        <button class="filter-btn active" data-category="all">All items</button>
+        <button class="filter-btn" data-category="snacks">South Indian Snacks</button>
+        <button class="filter-btn" data-category="veg-pickles">Veg Pickles</button>
+        <button class="filter-btn" data-category="non-veg-pickles">Non-Veg Pickles</button>
+        <button class="filter-btn" data-category="podis">Podis</button>
+      </div>
+      <p class="menu-note">Explore our homemade snack varieties, Andhra pickles and traditional podis. Pack sizes, prices and availability will be confirmed by Amma's Kitchen.</p>
+      <div class="menu-grid" id="foodList"></div>
+      <aside class="order-panel">
+        <div><p class="eyebrow">Your selection</p><h3>Your food basket</h3><div id="cartItems" class="cart-items">Your basket is empty. Add something delicious!</div></div>
+        <div class="cart-checkout"><p class="total-line">Price <strong><span id="total">To be confirmed</span></strong></p><button class="button button-dark" id="whatsappOrder">Order on WhatsApp <span>↗</span></button><small>WhatsApp opens with your order details. You can confirm availability and delivery with us.</small></div>
+      </aside>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-art"><div class="story-circle">♡</div><span>Simple ingredients.<br>Beautiful memories.</span></div>
+      <div class="story-copy"><p class="eyebrow">The heart behind every meal</p><h2>Food that feels<br><em>like home.</em></h2><p>At Amma's Kitchen, we believe the best meals are the ones made with patience, familiar flavours and love. We are here to bring a little warmth to your everyday table.</p><p class="signature">With love, from Amma's Kitchen</p></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow">We'd love to hear from you</p><h2>Let's make your<br><em>meal a happy one.</em></h2>
+      <p>Have a question about today's menu, availability or delivery? Send us a WhatsApp message.</p>
+      <a class="button button-light" id="contactWhatsApp" href="#">Chat with us on WhatsApp <span>↗</span></a>
+      <small class="contact-hint">Add your WhatsApp number in <code>script.js</code> before publishing. Prices and delivery will be confirmed when you order.</small>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#home">Amma's Kitchen</a><span>Homemade with love. © <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  <script>
+    document.querySelectorAll('[data-home-category]').forEach(link => link.addEventListener('click', () => {
+      const category = link.dataset.homeCategory;
+      const filter = document.querySelector(`.filter-btn[data-category="${category}"]`);
+      if (filter) filter.click();
+    }));
+  </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js").catch(error => console.error("App offline setup failed:", error));
+      });
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
