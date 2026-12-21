@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Amma's Kitchen",
-  "short_name": "Amma's Kitchen",
-  "description": "Homemade Andhra snacks, podis and pickles. Homemade with Love.",
+  "name": "Amma Inti Ruchulu",
+  "short_name": "Amma Inti Ruchulu",
+  "description": "Traditional Andhra snacks, podis and pickles. Traditional Taste • Homemade with Love.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#faf6eb",
-  "theme_color": "#6f3d25",
+  "theme_color": "#981c25",
   "icons": [
     {
       "src": "icon-192.png",
