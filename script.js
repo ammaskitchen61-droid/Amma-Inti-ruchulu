@@ -2,7 +2,7 @@
 // Example format for India: 919876543210 (no +, spaces or hyphens).
 const WHATSAPP_NUMBER = "919550248234";
 
-// Amma's Kitchen menu. Prices and pack sizes are confirmed on WhatsApp.
+// Amma Inti Ruchulu menu. Prices and pack sizes are confirmed on WhatsApp.
 const foods = [
   { name: "Arisalu", description: "Traditional Andhra jaggery and rice-flour sweet", category: "snacks", categoryLabel: "South Indian Snacks", emoji: "🍘", image: "images/ariselu.jpg" },
   { name: "Nuvvula Arisalu", description: "Arisalu with roasted sesame seeds", category: "snacks", categoryLabel: "South Indian Snacks", emoji: "🍘" , image: "images/nuvvula-arisalu.jpg" },
@@ -234,7 +234,7 @@ function updateCart() {
 function buildOrderMessage() {
   const lines = cart.map(item => `${item.name} — ${item.size} × ${item.quantity} @ ₹${item.unitPrice} = ₹${item.unitPrice * item.quantity}`);
   const total = cart.reduce((sum,item)=>sum+item.unitPrice*item.quantity,0);
-  return `Hello Amma's Kitchen! I would like to place this order:\n\n${lines.join("\n")}\n\nProduct total: ₹${total}\nPlease confirm availability, delivery charges and final amount.`;
+  return `Hello Amma Inti Ruchulu! I would like to place this order:\n\n${lines.join("\n")}\n\nProduct total: ₹${total}\nPlease confirm availability, delivery charges and final amount.`;
 }
 
 function openWhatsApp(message) {
@@ -255,7 +255,7 @@ document.getElementById("whatsappOrder").addEventListener("click", () => {
 
 document.getElementById("contactWhatsApp").addEventListener("click", event => {
   event.preventDefault();
-  openWhatsApp("Hello Amma's Kitchen! I would like to know more about your menu and delivery.");
+  openWhatsApp("Hello Amma Inti Ruchulu! I would like to know more about your menu and delivery.");
 });
 
 document.getElementById("categoryFilters").addEventListener("click", event => {
